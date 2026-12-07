@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zilestone — Digital E-Book Store & Offline Reader for Android</title>
+  <meta name="description" content="Curated digital e-books (₹99–₹179) and an AES-256 encrypted offline reader for Android. Zero ads, instant digital delivery.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand-link" href="index.html" aria-label="zilestone Home">
+      <img class="brand-wordmark" src="assets/wordmark_kesari.png" alt="zilestone">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#books" class="active">E-Books</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#about">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/manojsuthar3344/zilestone-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download App
+    </a>
+  </div>
+</header>
+  <main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker"><span class="kicker-dot"></span>Android Digital E-Book Store</div>
+        <h1 class="hero-title">Read deep.<br><span>Zero noise.</span></h1>
+        <p class="hero-lead">
+          <strong>zilestone</strong> is a curated digital e-book store and encrypted offline reader for Android.
+          Buy once in Indian Rupees (&#8377;99&ndash;&#8377;179), unlock immediately in your Library, and read offline anywhere with zero ads.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="https://github.com/manojsuthar3344/zilestone-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download Android APK (v1.0.9)
+          </a>
+          <a class="btn-secondary" href="#books">Browse E-Books</a>
+        </div>
+        <div class="hero-trust">
+          <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Instant digital delivery</span>
+          <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AES-256 offline vault</span>
+          <span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Transparent INR pricing</span>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Featured zilestone digital e-books">
+        <div class="stage-book left">
+          <img src="assets/covers/cover_02.jpg" alt="Tiny Systems e-book cover">
+        </div>
+        <div class="stage-book center">
+          <img src="assets/covers/cover_01.jpg" alt="Money Thinking e-book cover">
+        </div>
+        <div class="stage-book right">
+          <img src="assets/covers/cover_04.jpg" alt="Deep Focus e-book cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="books">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Catalog &amp; Pricing (INR)</p>
+          <h2 class="section-title">Curated Digital Editions</h2>
+          <p class="section-sub">One-time payment per e-book&mdash;no recurring subscriptions, no shipping fees, and zero pop-up ads.</p>
+        </div>
+      </div>
+
+      <div class="filter-row" role="tablist" aria-label="Filter e-books by category">
+      <button class="chip active" type="button" data-filter="All">All</button>
+      <button class="chip" type="button" data-filter="Finance">Finance</button>
+      <button class="chip" type="button" data-filter="Habits">Habits</button>
+      <button class="chip" type="button" data-filter="Strategy">Strategy</button>
+      <button class="chip" type="button" data-filter="Focus">Focus</button>
+      <button class="chip" type="button" data-filter="Discipline">Discipline</button>
+      <button class="chip" type="button" data-filter="Investing">Investing</button>
+      <button class="chip" type="button" data-filter="Mindset">Mindset</button>
+      <button class="chip" type="button" data-filter="Influence">Influence</button>
+      </div>
+
+      <div class="books-grid" id="booksGrid">
+      <article class="book-card" data-cat="Finance" data-title="Money Thinking" data-author="Aarav Mehta" data-price="&#8377;149" data-cover="assets/covers/cover_01.jpg" data-summary="Practical mental models on how psychology, patience, and everyday choices quietly build long-term financial independence." tabindex="0" role="button" aria-label="View details for Money Thinking">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_01.jpg" alt="Money Thinking by Aarav Mehta — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Finance</div>
+        <h3 class="book-title">Money Thinking</h3>
+        <p class="book-author">Aarav Mehta</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;149</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Habits" data-title="Tiny Systems" data-author="Meera Krishnan" data-price="&#8377;129" data-cover="assets/covers/cover_02.jpg" data-summary="Design low-friction daily routines that compound without relying on fragile bursts of motivation." tabindex="0" role="button" aria-label="View details for Tiny Systems">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_02.jpg" alt="Tiny Systems by Meera Krishnan — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Habits</div>
+        <h3 class="book-title">Tiny Systems</h3>
+        <p class="book-author">Meera Krishnan</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;129</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Strategy" data-title="Rules of Power" data-author="Devansh Rao" data-price="&#8377;179" data-cover="assets/covers/cover_03.jpg" data-summary="A grounded field guide to leverage, negotiation, clear boundaries, and calm strategic thinking in work and life." tabindex="0" role="button" aria-label="View details for Rules of Power">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_03.jpg" alt="Rules of Power by Devansh Rao — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Strategy</div>
+        <h3 class="book-title">Rules of Power</h3>
+        <p class="book-author">Devansh Rao</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;179</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Focus" data-title="Deep Focus" data-author="Kavya Nair" data-price="&#8377;99" data-cover="assets/covers/cover_04.jpg" data-summary="Reclaim uninterrupted hours in a noisy world with structured single-tasking workflows and distraction hygiene." tabindex="0" role="button" aria-label="View details for Deep Focus">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_04.jpg" alt="Deep Focus by Kavya Nair — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Focus</div>
+        <h3 class="book-title">Deep Focus</h3>
+        <p class="book-author">Kavya Nair</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;99</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Discipline" data-title="Morning Edge" data-author="Rohan Deshmukh" data-price="&#8377;139" data-cover="assets/covers/cover_05.jpg" data-summary="Own the first hour of every day with realistic energy routines built for students, creators, and working professionals." tabindex="0" role="button" aria-label="View details for Morning Edge">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_05.jpg" alt="Morning Edge by Rohan Deshmukh — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Discipline</div>
+        <h3 class="book-title">Morning Edge</h3>
+        <p class="book-author">Rohan Deshmukh</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;139</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Investing" data-title="Compound Wealth" data-author="Ananya Verma" data-price="&#8377;159" data-cover="assets/covers/cover_06.jpg" data-summary="Understand the quiet math of long-term investing, risk control, and consistent saving in clear everyday language." tabindex="0" role="button" aria-label="View details for Compound Wealth">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_06.jpg" alt="Compound Wealth by Ananya Verma — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Investing</div>
+        <h3 class="book-title">Compound Wealth</h3>
+        <p class="book-author">Ananya Verma</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;159</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Mindset" data-title="Calm Mindset" data-author="Siddharth Joshi" data-price="&#8377;119" data-cover="assets/covers/cover_07.jpg" data-summary="Practical tools for staying steady under deadline pressure, uncertainty, and modern digital overload." tabindex="0" role="button" aria-label="View details for Calm Mindset">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_07.jpg" alt="Calm Mindset by Siddharth Joshi — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Mindset</div>
+        <h3 class="book-title">Calm Mindset</h3>
+        <p class="book-author">Siddharth Joshi</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;119</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      <article class="book-card" data-cat="Influence" data-title="Quiet Influence" data-author="Tara Kulkarni" data-price="&#8377;149" data-cover="assets/covers/cover_08.jpg" data-summary="Communicate clearly, earn lasting trust, and lead teams without raising your voice." tabindex="0" role="button" aria-label="View details for Quiet Influence">
+        <div class="book-cover-wrap">
+          <img src="assets/covers/cover_08.jpg" alt="Quiet Influence by Tara Kulkarni — zilestone Edition" loading="lazy">
+        </div>
+        <div class="book-cat">Influence</div>
+        <h3 class="book-title">Quiet Influence</h3>
+        <p class="book-author">Tara Kulkarni</p>
+        <div class="book-foot">
+          <span class="book-price">&#8377;149</span>
+          <span class="book-action">View Details</span>
+        </div>
+      </article>
+      </div>
+
+      <p class="catalog-note">
+        <strong>How purchases work:</strong> All listed prices are final one-time prices in Indian Rupees (INR, &#8377;) inclusive of instant digital delivery inside the <strong>zilestone</strong> Android app. Free (&#8377;0) and paid editions are purchased securely inside the app via Razorpay (UPI, Debit/Credit Cards, and Netbanking). No physical books are shipped.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Built For Focus</p>
+          <h2 class="section-title">Everything a serious reader needs</h2>
+          <p class="section-sub">Clean typography, offline security, and five minimalist tabs: Store, Library, Write, Search, and Chat.</p>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card">
+          <div class="bento-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3>Encrypted Offline Vault</h3>
+          <p>Downloaded e-books are stored privately on your device inside an AES-256 encrypted vault so you can read smoothly on flights, trains, and low-network commutes.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/></svg></div>
+          <h3>Zoom-Locked Highlighter &amp; Notes</h3>
+          <p>Mark key passages with a crisp highlighter and eraser that stays locked accurately to the page even when you zoom in, synced safely with your account.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+          <h3>Auto, Light &amp; True OLED Dark Themes</h3>
+          <p>Switch effortlessly between warm daylight paper and deep obsidian dark mode inside Settings for comfortable late-night reading without harsh glare.</p>
+        </div>
+        <div class="bento-card">
+          <div class="bento-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Zero Ads &amp; Reader Community</h3>
+          <p>No banner ads or distracting feeds inside your books. Share quotes, like editions, sort by Free, Paid, or Most Liked, and connect with readers in moderated spaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Instant Access</p>
+          <h2 class="section-title">From purchase to reading in seconds</h2>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>Install the Android App</h3>
+          <p>Download the free <strong>zilestone</strong> Android APK, create your account with email or Google Sign-In, and browse free or paid editions.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>Pay Securely in INR</h3>
+          <p>Choose an e-book and complete checkout inside the app via Razorpay using UPI, Credit/Debit Card, or Netbanking.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>Read Instantly Offline</h3>
+          <p>Your e-book unlocks immediately in your <strong>Library</strong> tab with permanent access and encrypted offline reading support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="container" style="max-width:860px;">
+      <p class="section-label">About Us</p>
+      <h2 class="section-title" style="margin-bottom:16px;">About zilestone</h2>
+      <p style="font-size:16px;color:#2f2a26;margin:0 0 14px;">
+        <strong>zilestone</strong> is an independent Indian digital publishing and e-book reading platform created to help readers focus deeply on practical books in personal finance, habits, focus, strategy, and mindset.
+      </p>
+      <p style="font-size:16px;color:#2f2a26;margin:0 0 14px;">
+        Instead of locking readers into expensive monthly subscriptions or ad-heavy PDF viewers, zilestone lets you purchase individual digital e-books with transparent one-time pricing in Indian Rupees and keep them securely inside your account library.
+      </p>
+      <p style="font-size:15px;color:var(--muted);margin:0;">
+        Have a question about an order, refund, or book access? Email us anytime at
+        <a href="mailto:zilestone.support@gmail.com" style="color:var(--kesari-deep);text-decoration:underline;font-weight:600;">zilestone.support@gmail.com</a>
+        or visit our <a href="contact.html" style="color:var(--kesari-deep);text-decoration:underline;font-weight:600;">Contact page</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="container">
+      <div class="download-box">
+        <div class="download-app-icon">
+          <img src="assets/app_icon_192.png" alt="zilestone Android app icon">
+        </div>
+        <div>
+          <h2>Get zilestone for Android</h2>
+          <p>Latest release: <strong>v1.0.9</strong> &bull; Android 7.0+ &bull; Free app download &bull; Paid e-books from &#8377;99</p>
+        </div>
+        <a class="btn-primary" href="https://github.com/manojsuthar3344/zilestone-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download APK
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal-backdrop" id="bookModal" aria-hidden="true" role="dialog" aria-labelledby="mTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="mClose" type="button" aria-label="Close book details">&times;</button>
+    <div class="modal-cover">
+      <img id="mCover" src="assets/covers/cover_01.jpg" alt="">
+    </div>
+    <div class="modal-body">
+      <div class="book-cat" id="mCat">Category</div>
+      <h3 id="mTitle" style="font-size:24px;font-family:Georgia,serif;margin:2px 0 4px;">Book Title</h3>
+      <p id="mAuthor" style="color:var(--muted);font-size:14px;margin:0;">Author</p>
+      <div class="modal-price" id="mPrice">&#8377;149</div>
+      <p id="mSummary" style="font-size:14.5px;color:#2f2a26;margin:0;"></p>
+      <ul class="modal-meta">
+        <li><strong>Format:</strong> Digital E-Book (In-App Encrypted PDF)</li>
+        <li><strong>Delivery:</strong> Instant unlock in Library (no physical shipping)</li>
+        <li><strong>Payment:</strong> One-time INR purchase inside the app via Razorpay</li>
+      </ul>
+      <a class="btn-primary" href="https://github.com/manojsuthar3344/zilestone-releases/releases/latest" target="_blank" rel="noopener noreferrer" style="margin-top:auto;">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Open in zilestone App
+      </a>
+    </div>
+  </div>
+</div>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img class="footer-wordmark" src="assets/wordmark_white.png" alt="zilestone">
+        <p style="font-size:14px;color:#b2a89e;margin:0 0 10px;max-width:300px;">
+          Curated digital e-books and a distraction-free, AES-256 encrypted offline reader built for Android.
+        </p>
+        <p style="font-size:12.5px;color:#8e847b;margin:0;">
+          Payments securely processed in INR (&#8377;) via Razorpay.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html#books">E-Book Catalog</a></li>
+          <li><a href="index.html#features">App Features</a></li>
+          <li><a href="index.html#how-it-works">How It Works</a></li>
+          <li><a href="index.html#download">Download Android APK</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refund.html">Cancellation &amp; Refund Policy</a></li>
+          <li><a href="shipping.html">Shipping &amp; Delivery Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us Page</a></li>
+          <li>Support: <a href="mailto:zilestone.support@gmail.com">zilestone.support@gmail.com</a></li>
+          <li>Business: <a href="mailto:zilestoneindia@gmail.com">zilestoneindia@gmail.com</a></li>
+          <li style="color:#9e958c;font-size:13px;">Rajasthan, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 zilestone. All rights reserved.</span>
+      <span>100% Digital E-Books &bull; Android Package: <code>com.zilestone.zilestone_app</code></span>
+    </div>
+  </div>
+</footer>
+  <script src="app.js"></script>
+</body>
+</html>
